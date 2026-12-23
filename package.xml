@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>guardian_patrol</name>
+  <version>1.0.0</version>
+  <description>ArUco localization, waypoint patrol and learned fall detection</description>
+  <maintainer email="117344067+weedain03@users.noreply.github.com">weedain03</maintainer>
+  <license>Proprietary</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
